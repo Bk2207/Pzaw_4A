@@ -89,13 +89,9 @@ function App() {
     event.preventDefault();
 
     if(errors.length == 0){
-      let tmpCharacets = characters;
+      setCharacters(prev => prev.concat(currentFormData));
 
-      tmpCharacets.push(currentFormData);
-
-      setCharacters(tmpCharacets);
       console.log(characters);
-    }
     else{
       console.log("Fix the errors first");
     }    
